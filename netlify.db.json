@@ -1,0 +1,15 @@
+{
+  "tables": {
+    "songs": {
+      "primaryKey": "id",
+      "columns": {
+        "id": "string",
+        "title": "string",
+        "author": "string",
+        "filename": "string",
+        "blobKey": "string",
+        "createdAt": "string"
+      }
+    }
+  }
+}
